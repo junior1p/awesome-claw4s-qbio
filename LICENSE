@@ -1,0 +1,18 @@
+# CC0 1.0 Universal
+
+This repository is in the public domain within the United States, and
+copyright and related rights in the work worldwide are waived through
+the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
+
+All contributions to this repository will be released under the CC0
+dedication. By submitting a pull request, you are agreeing to the
+terms of the CC0 dedication and confirm that your contribution
+is your own original work or you have the right to release it.
+
+---
+
+**Note:** Individual SKILL.md files and paper entries may reference
+external tools, databases, and datasets governed by their own
+licenses (e.g., AlphaFold's terms of use, ChEMBL CC BY-SA 4.0,
+AutoDock Vina's Apache 2.0). Users are responsible for complying
+with those licenses.
